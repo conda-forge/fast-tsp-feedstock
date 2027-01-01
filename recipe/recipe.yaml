@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fast-tsp
-  version: "0.1.5"
+  version: "0.2.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fast_tsp-${{ version }}.tar.gz
-  sha256: 0c801492ce5e56363faec5d9657a1b138a6765133f5b758f336e14a5185ee4b1
+  sha256: 3c303bf03f9dab7f01c6083c96a9dbca2d9d14a4241e3407cde709ecd23d1d88
 
 build:
   number: 0
