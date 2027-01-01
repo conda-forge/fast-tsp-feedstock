@@ -13,7 +13,7 @@ source:
   sha256: 0c801492ce5e56363faec5d9657a1b138a6765133f5b758f336e14a5185ee4b1
 
 build:
-  number: 0
+  number: 1
   script:
     # scikit-build (classic) otherwise falls back to Makefiles/MSBuild
     env:
